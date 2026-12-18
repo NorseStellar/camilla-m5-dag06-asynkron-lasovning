@@ -7,5 +7,9 @@
 //   vanta(500).then(() => console.log("500 ms har gått"));
 
 export function vanta(ms: number): Promise<void> {
-  // TODO
+   return new Promise((resolve) => {
+      setTimeout(() => {
+         resolve();
+      }, ms);
+   });
 }
