@@ -9,8 +9,7 @@ Regler:
 
 | Snutt | Min gissning (i ordning) | Faktisk utskrift | Rätt? | Min regel om jag hade fel |
 | | | | | |
-| 1 | 1: Beställer kaffe
-2: Läser tidningen| | | |
+| 1 | 1: Beställer kaffe| 2: Läser tidningen| | |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
@@ -57,8 +56,31 @@ Snutt 7
 fel: slut på mjölk
 städar
 
+Snutt 8
+Beställer
+sätter mig
+bullen klar
+kaffet klart
+
+Snutt 9
+väntar på båda
+["kaffe" "bulle"]
+trodde: bulle kaffe
+
+Snutt 10
+1
+6
+3
+2
+4
+5
+
+Snutt 11
+c
+ab
+
 ## Tre meningar med egna ord
 
-1. JavaScript väntar inte på `setTimeout`, utan ...
-2. En promise har tre tillstånd: ...
-3. `then` körs alltid ...
+1. JavaScript väntar inte på `setTimeout`, utan kör den vanliga koden först - då den är klar körs callbacken då timern är slut.
+2. En promise har tre tillstånd: pending, fulfilled, rejected,
+3. `then` körs alltid om ett promise är fulfilled.
